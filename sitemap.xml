@@ -1,68 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.natureformedlandscaping.com/</loc>
-    <lastmod>2026-04-24</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6740.jpg</image:loc>
+      <image:title>Paradise Valley estate pool with stacked travertine wall and copper bowls</image:title>
+      <image:caption>Luxury Scottsdale landscape — resort-style pool, manicured ficus hedge, and estate hardscape by Nature Formed Landscaping.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6731.jpg</image:loc>
+      <image:title>Copper fire bowls on travertine pool wall — Scottsdale estate</image:title>
+      <image:caption>Bespoke hardscape detail: travertine pool wall, copper water bowls with river rock, manicured ficus hedge.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6737.jpg</image:loc>
+      <image:title>Scottsdale estate hedge wall geometry</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/services.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6750.jpg</image:loc>
+      <image:title>Maintained Scottsdale estate yard — Nature Formed routine care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/palo-verde-yard.jpg</image:loc>
+      <image:title>Mature palo verde tree over manicured Scottsdale lawn</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/portfolio.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6740.jpg</image:loc>
+      <image:title>Paradise Valley estate pool build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6723.jpg</image:loc>
+      <image:title>Scottsdale estate spa with boulder feature and formal hedge</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/about.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6749.jpg</image:loc>
+      <image:title>Nature Formed crew shaping a Scottsdale estate ficus hedge</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/appointments.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/contact.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/silverleaf-landscaping.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.natureformedlandscaping.com/images/estate/p6731.jpg</image:loc>
+      <image:title>Luxury landscape design in Silverleaf — copper bowls, travertine, hedge</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/paradise-valley-landscaping.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/dc-ranch-landscaping.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/troon-north-landscaping.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.natureformedlandscaping.com/desert-mountain-landscaping.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>

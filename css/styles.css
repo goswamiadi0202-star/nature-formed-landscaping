@@ -956,6 +956,21 @@ section.section--warm { background: var(--warm-white); }
   .hero__panel { grid-column: 2; grid-row: 2; align-self: end; border-top: none; margin-top: 0; padding-top: 0; }
 }
 
+
+.hero__trust {
+  margin: 1.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  font-family: "Lora", Georgia, serif;
+  font-style: italic;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.68);
+  letter-spacing: 0.01em;
+}
+.hero__trust span { margin: 0 0.35em; opacity: 0.55; }
+@media (max-width: 600px) { .hero__trust { font-size: 0.875rem; } }
+
 /* ---------- EDITORIAL STATEMENT ---------- */
 .statement {
   background: var(--cream);
