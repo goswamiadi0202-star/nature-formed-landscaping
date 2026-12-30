@@ -114,6 +114,8 @@
   <!-- ========== FILTER BAR ========== -->
   <div class="filter-bar" role="tablist" aria-label="Filter projects">
     <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+    <button class="filter-btn" data-filter="water" role="tab" aria-selected="false">Water Features</button>
+    <button class="filter-btn" data-filter="wash" role="tab" aria-selected="false">Pressure Washing</button>
     <button class="filter-btn" data-filter="redesign" role="tab" aria-selected="false">Full Redesigns</button>
     <button class="filter-btn" data-filter="hardscape" role="tab" aria-selected="false">Hardscaping</button>
     <button class="filter-btn" data-filter="turf" role="tab" aria-selected="false">Turf</button>
@@ -122,6 +124,46 @@
   <!-- ========== PROJECT GRID ========== -->
   <main class="section--cream" style="padding: 0;">
     <div class="portfolio-grid">
+      <!-- NEW: Water Feature — Boulder Waterfall -->
+      <article class="portfolio-card portfolio-card--tall reveal" data-category="water">
+        <div class="image-placeholder" data-label=""><img src="images/estate/water-feature-sunset.jpg" alt="Sunset shot of boulder waterfall feature with uplighting" loading="lazy" /></div>
+        <div class="portfolio-card__overlay">
+          <div class="portfolio-card__cat">Water Feature</div>
+          <p class="portfolio-card__title">Boulder Waterfall &amp; Stream</p>
+          <div class="portfolio-card__location">Scottsdale, AZ</div>
+          <span class="portfolio-card__link">View Project →</span>
+        </div>
+      </article>
+      <!-- NEW: Water Feature — Cascade in Motion -->
+      <article class="portfolio-card reveal" data-category="water" data-delay="1">
+        <div class="image-placeholder"><video autoplay muted loop playsinline preload="none" data-lazy-video poster="images/estate/water-feature-poster-2.jpg"><source src="images/videos/img_2751.mp4" type="video/mp4" /></video></div>
+        <div class="portfolio-card__overlay">
+          <div class="portfolio-card__cat">Water Feature</div>
+          <p class="portfolio-card__title">Full Cascade Flow</p>
+          <div class="portfolio-card__location">Scottsdale, AZ</div>
+          <span class="portfolio-card__link">View Project →</span>
+        </div>
+      </article>
+      <!-- NEW: Pressure Washing — Travertine Entry -->
+      <article class="portfolio-card reveal" data-category="wash">
+        <div class="image-placeholder"><video autoplay muted loop playsinline preload="none" data-lazy-video poster="images/estate/pressure-washing-action-poster.jpg"><source src="images/videos/img_8353.mp4" type="video/mp4" /></video></div>
+        <div class="portfolio-card__overlay">
+          <div class="portfolio-card__cat">Pressure Washing</div>
+          <p class="portfolio-card__title">Travertine Entry &amp; Stone Column</p>
+          <div class="portfolio-card__location">Scottsdale, AZ</div>
+          <span class="portfolio-card__link">View Project →</span>
+        </div>
+      </article>
+      <!-- NEW: Pressure Washing — Front Door -->
+      <article class="portfolio-card reveal" data-category="wash" data-delay="1">
+        <div class="image-placeholder"><video autoplay muted loop playsinline preload="none" data-lazy-video><source src="images/videos/img_8352.mp4" type="video/mp4" /></video></div>
+        <div class="portfolio-card__overlay">
+          <div class="portfolio-card__cat">Pressure Washing</div>
+          <p class="portfolio-card__title">Front Door &amp; Entry Soft-Wash</p>
+          <div class="portfolio-card__location">Scottsdale, AZ</div>
+          <span class="portfolio-card__link">View Project →</span>
+        </div>
+      </article>
       <!-- 1 -->
       <article class="portfolio-card portfolio-card--tall reveal" data-category="hardscape">
         <div class="image-placeholder" data-label="Herringbone Paver Walkway — Phoenix (finished)"><img src="images/projects/paver-walkway-finished.jpg" alt="Finished herringbone paver walkway front entrance" loading="lazy" /></div>

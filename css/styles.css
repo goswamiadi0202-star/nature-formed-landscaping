@@ -2713,3 +2713,8 @@ select.contact-form__input {
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Mobile homepage pruning — hide lower-conversion sections under 768px for a tighter luxury-feel scroll */
+@media (max-width: 768px) {
+  .mobile-hide { display: none !important; }
+}
